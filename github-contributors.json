@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T17:45:30.273Z",
+  "updatedAt": "2026-12-26T22:04:54.360Z",
   "contributors": [
     {
       "login": "CanerKoyuncu",
@@ -155,7 +155,7 @@
     {
       "login": "bcaglarr",
       "name": "Bağdagül Çağlar",
-      "commits": 36,
+      "commits": 37,
       "firstContribution": "2026-07-19",
       "repos": [
         "gallipolixyz.github.io"
@@ -211,7 +211,7 @@
     {
       "login": "KadirKayacan",
       "name": "Lambert",
-      "commits": 4,
+      "commits": 6,
       "firstContribution": "2026-09-13",
       "repos": [
         "gallipolixyz.github.io"
