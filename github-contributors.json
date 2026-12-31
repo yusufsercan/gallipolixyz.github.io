@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T09:37:33.651Z",
+  "updatedAt": "2026-12-31T17:58:14.878Z",
   "contributors": [
     {
       "login": "CanerKoyuncu",
@@ -23,7 +23,7 @@
     {
       "login": "oksuzkayra",
       "name": null,
-      "commits": 62,
+      "commits": 63,
       "firstContribution": "2025-05-04",
       "repos": [
         "gallipolixyz.github.io",
@@ -247,7 +247,7 @@
     {
       "login": "beratocal7",
       "name": null,
-      "commits": 14,
+      "commits": 17,
       "firstContribution": "2026-11-29",
       "repos": [
         "gallipolixyz.github.io"
